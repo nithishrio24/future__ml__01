@@ -1,0 +1,41 @@
+╔════════════════════════════════════════════════════════════╗
+║         HOW TO OPEN THE DASHBOARD                         ║
+╚════════════════════════════════════════════════════════════╝
+
+METHOD 1 (EASIEST):
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Double-click: LAUNCH_DASHBOARD.bat
+
+This will:
+✓ Start the backend server
+✓ Start the frontend server  
+✓ Open your browser automatically
+
+
+METHOD 2 (MANUAL):
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+1. Open a terminal/command prompt
+2. Run: python app.py        (starts backend)
+3. In another terminal, run: python server.py
+4. Open browser to: http://localhost:8080
+
+
+METHOD 3 (QUICK TEST - No Server):
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Just double-click: index.html
+
+This will show the dashboard with sample data.
+Some features may not work without the backend running.
+
+
+════════════════════════════════════════════════════════════
+After launching, the dashboard will be at:
+   http://localhost:8080
+════════════════════════════════════════════════════════════
+
+If you see JSON instead of the dashboard:
+- Make sure you're opening http://localhost:8080 (not 5000)
+- Port 5000 is the API backend (JSON)
+- Port 8080 is the dashboard (HTML)
+
+════════════════════════════════════════════════════════════
